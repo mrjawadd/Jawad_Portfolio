@@ -1,0 +1,50 @@
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Jawad Ali | Software Developer and AI/ML Enthusiast</title>
+    <meta name="description" content="Portfolio of Jawad Ali, Computer Science student at the University of Sindh: Python, AI, machine learning and computer vision projects.">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css"></head><body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header><a class="brand" href="#home">Jawad Ali</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav><button id="theme">Dark mode</button></header>
+    <main id="main">
+    <section id="home" class="hero"><div><h1>Jawad Ali</h1><p class="role">Computer Science Student, Software Developer, AI &amp; ML Enthusiast</p>
+    <p class="type" aria-label="Software, Python and computer vision developer"><span id="typed" aria-hidden="true">Software Developer</span></p>
+    <p>Building practical digital solutions through software development, artificial intelligence, and continuous learning.</p>
+    <p>I turn what I learn into working projects, from chatbots to gesture-controlled apps.</p>
+    <p class="row"><a class="btn" href="#projects">View My Projects</a><a class="btn alt" id="resume" href="resume.pdf" download>Download My Resume</a></p>
+    <p class="row social"></p></div><img src="images/profile.jpg" width="720" height="900" alt="Jawad Ali in a plum suit standing beside a railing"></section>
+    <section id="about"><h2>About me</h2><div class="two"><div><p>I'm Jawad Ali, a Computer Science student at the University of Sindh, Jamshoro, Pakistan. I have a strong interest in software development, Python programming, artificial intelligence, machine learning, and computer vision.</p><p>I enjoy developing practical applications, exploring emerging technologies, and improving my programming skills through hands-on projects. My goal is to become a skilled software developer and contribute to meaningful technology-driven solutions.</p></div>
+    <dl><dt>Location</dt><dd>Jamshoro, Sindh, Pakistan</dd><dt>University</dt><dd>University of Sindh, Jamshoro</dd><dt>Degree</dt><dd>BS Computer Science, 2023 to present</dd><dt>Status</dt><dd>Final-year student</dd><dt>Open to</dt><dd>Internships, entry-level roles and freelance projects</dd></dl></div></section>
+    <section id="skills"><h2>Technical skills</h2><div id="skillList" class="grid"></div></section>
+    <section id="projects"><h2>Projects</h2><div id="filters" class="row" aria-label="Filter projects"></div><div id="projectList" class="grid"></div></section>
+    <section id="experience"><h2>Experience</h2><ol><li><h3>Software Developer Intern</h3><p>Industronics Engineering, on-site<br>July 2026, 1 month</p><ul><li>Worked on website development using Python, PHP and JavaScript.</li><li>Worked with MySQL for database-related tasks.</li><li>Gained practical exposure to professional software workflows.</li></ul></li><li><h3>Mathematics Tutor</h3><p>Noor Asif Academy, Johi, 2 months</p><p>Taught Mathematics to Matric and Grade 11 students.</p></li></ol></section>
+    <section id="education"><h2>Education</h2><ol><li><h3>BS Computer Science</h3><p>University of Sindh, Jamshoro<br>2023 to present, final year</p></li><li><h3>Intermediate, Pre-Engineering</h3><p>Degree College Johi, District Dadu<br>2020 to 2022, BISE Hyderabad, Grade A</p></li></ol></section>
+    <section id="certificates"><h2>Certifications and achievements</h2><div class="grid"><article><h3>Python Development, PITP at MUET</h3><p>Achieved the top position in the course and received a shield of recognition from the Special Assistant to the Chief Minister of Sindh for IT Affairs.</p></article><article><h3>Web Development, NAVTTC</h3><p>3-month course, certificate of completion.</p></article><article><h3>Google AI Essentials</h3><p>Completed through Coursera, focused on understanding and applying AI tools.</p></article></div></section>
+    <section id="contact"><h2>Let's Build Something Together.</h2><form id="form"><label>Full name<input name="name" autocomplete="name" required></label><label>Email address<input type="email" name="email" autocomplete="email" required></label><label>Subject<input name="subject" required></label><label>Message<textarea name="message" rows="5" required></textarea></label><button class="btn">Send message</button><p id="status" role="status"></p></form><p>Email: <a href="mailto:jawadkhoso575@gmail.com">jawadkhoso575@gmail.com</a><br>Phone: <a href="tel:+923462237618">0346 2237618</a><br>Jamshoro, Sindh, Pakistan</p><p class="row social"></p></section>
+    </main>
+    <footer><strong>Jawad Ali</strong><p>Computer Science student building software and AI projects.</p><p class="row"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="#home">Back to top</a></p><p class="row social"></p><p>© <span id="year"></span> Jawad Ali</p></footer>
+    <script src="js/script.js"></script>
+    <script>
+    // Full project list: name, mark, categories, description, tech, GitHub URL
+    {
+    const old = Object.fromEntries(projects.map(p => [p[1], p]));
+    const link = (p, repo) => [...p.slice(0, 5), G + repo];
+    projects.splice(0, projects.length,
+      old.RAG,
+      link(old.CSV, "CSV-Data-Analyzer-Web-App"),
+      link(old.CV, "Virtual-Drag-and-Drop-Using-Hand-Gestures"),
+      ["Breast Cancer Detector","ML",[P,AI,W],"Machine learning web app for real-time predictions.","Python,Scikit-learn",G+"Breast_Cancer_Detector"],
+      ["Chatbot","BOT",[P,AI],"Smart Q&A chatbot integrated using a Python backend.","Python",G+"chat_bot"],
+      ["Flask Portfolio","PF",[P,W],"Modern personal portfolio built using Flask and SQLite.","Python,Flask,SQLite",G+"jawad-Portfolio"],
+      ["Library Management System","LMS",[P,W],"Complete library management tool using Python, Flask and SQLite.","Python,Flask,SQLite",G+"LibraryManagementSystem"],
+      link(old.SMS, "studentManagementSystem"),
+      ["Flask CRUD Web App","CRUD",[P,W],"Create, read, update and delete items through a web interface backed by SQLite.","Python,Flask,SQLite",G+"Flask-CRUD-app"],
+      ["Tourist Feedback App","TF",[W],"Feedback form system for tourist attractions with image uploads and analytics.","Image Uploads,Analytics",G+"tourist-Feedback"],
+      ["Weather App","WX",[W],"Dynamic weather web app with live API integration and an interactive UI.","Weather API",G+"weather_app"],
+      ["Currency Converter","FX",[W],"Live currency converter using a real-time exchange rates API.","Exchange Rates API",G+"currencyConverter"],
+      ["Interactive Calculator","CALC",[P,W],"Web-based calculator with a modern UI and responsive design.","Flask,Responsive Design",G+"Flask_calculator"]
+    );
+    show("All Projects");
+    }
+    </script>
+    </body></html>
