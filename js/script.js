@@ -87,7 +87,7 @@ show("All Projects");
 const links=[
   ["GitHub","https://github.com/mrjawadd"],
   ["LinkedIn","https://www.linkedin.com/in/jawad-khoso-29961b296/"],
-  ["Portfolio","https://jawadali63.pythonanywhere.com/"]
+  ["Portfolio","https://mrjawadd.github.io/Jawad_Portfolio/"]
 ];
 
 if(EMAIL) links.push(["Email","mailto:"+EMAIL]);
